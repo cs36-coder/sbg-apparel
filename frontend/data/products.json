@@ -1,0 +1,130 @@
+[
+  {
+    "id": "sbg-tee-001",
+    "slug": "saved-by-god-tee",
+    "name": "Saved By God Tee",
+    "category": "tees",
+    "price": 3500,
+    "priceDisplay": "$35.00",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "The foundational piece of the SBG collection. A premium heavyweight tee bearing the declaration that defines everything we do. 100% cotton, oversized fit, pre-shrunk.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80"
+    ],
+    "featured": true,
+    "tags": ["bestseller", "new"]
+  },
+  {
+    "id": "sbg-tee-002",
+    "slug": "romans-8-tee",
+    "name": "Romans 8 Tee",
+    "category": "tees",
+    "price": 3800,
+    "priceDisplay": "$38.00",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "Romans 8:38-39 printed on a premium garment-dyed tee. Nothing can separate us from the love of God. Vintage washed, relaxed fit.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&q=80"
+    ],
+    "featured": true,
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "sbg-tee-003",
+    "slug": "galatians-tee",
+    "name": "Galatians 2:20 Tee",
+    "category": "tees",
+    "price": 3500,
+    "priceDisplay": "$35.00",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "\"I have been crucified with Christ and I no longer live, but Christ lives in me.\" Minimal front print on a heavyweight white tee.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=800&q=80"
+    ],
+    "featured": false,
+    "tags": ["new"]
+  },
+  {
+    "id": "sbg-hoodie-001",
+    "slug": "sbg-pullover-hoodie",
+    "name": "SBG Pullover Hoodie",
+    "category": "hoodies",
+    "price": 6500,
+    "priceDisplay": "$65.00",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "The SBG Pullover. 400gsm fleece, dropped shoulder, kangaroo pocket. Heavyweight, built to last. The SBG wordmark embroidered on the chest.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=800&q=80"
+    ],
+    "featured": true,
+    "tags": ["bestseller", "new"]
+  },
+  {
+    "id": "sbg-hoodie-002",
+    "slug": "cross-logo-hoodie",
+    "name": "Cross Logo Hoodie",
+    "category": "hoodies",
+    "price": 6800,
+    "priceDisplay": "$68.00",
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "A bold cross graphic across the back. Front chest embroidery. 400gsm fleece, relaxed fit. Faith without apology.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80"
+    ],
+    "featured": false,
+    "tags": []
+  },
+  {
+    "id": "sbg-hat-001",
+    "slug": "sbg-dad-hat",
+    "name": "SBG Dad Hat",
+    "category": "hats",
+    "price": 3200,
+    "priceDisplay": "$32.00",
+    "sizes": ["One Size"],
+    "description": "Unstructured six-panel cap with embroidered SBG logo on the front and an adjustable strap. Washed cotton. Wear it every day.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=800&q=80"
+    ],
+    "featured": true,
+    "tags": ["bestseller"]
+  },
+  {
+    "id": "sbg-hat-002",
+    "slug": "embroidered-cross-cap",
+    "name": "Embroidered Cross Cap",
+    "category": "hats",
+    "price": 3500,
+    "priceDisplay": "$35.00",
+    "sizes": ["One Size"],
+    "description": "Structured snapback with embroidered cross on the front panel. Flat brim. Clean and bold.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1534215754734-18e55d13e346?w=800&q=80"
+    ],
+    "featured": false,
+    "tags": ["new"]
+  },
+  {
+    "id": "sbg-acc-001",
+    "slug": "sbg-tote-bag",
+    "name": "SBG Canvas Tote",
+    "category": "accessories",
+    "price": 2500,
+    "priceDisplay": "$25.00",
+    "sizes": ["One Size"],
+    "description": "Heavy duty canvas tote with the SBG wordmark. 100% natural cotton canvas. Carry your faith everywhere.",
+    "stripePriceId": "",
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80"
+    ],
+    "featured": false,
+    "tags": []
+  }
+]
